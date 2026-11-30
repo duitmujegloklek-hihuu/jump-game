@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUMP GAME</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>JUMP GAME</h1>
+    <p>kempluuuu</p>
+
+    <div id="game">
+        <div id="score">Score: 0</div>
+        <div id="player"></div>
+        <div id="obstacle"></div>
+        <div id="ground"></div>
+
+        <div id="startScreen" class="screen">
+            <h2>JUMP GAME</h2>
+            <p>障害物をジャンプで避けよう！</p>
+            <label for="playerName">PLAYER NAME</label>
+            <input id="playerName" type="text" maxlength="12"
+                   placeholder="名前を入力してください" autocomplete="off">
+            <button id="startButton">START</button>
+
+            <div class="leaderboard">
+                <h3>🏆 TOP 5 SCORE</h3>
+                <ol id="startLeaderboard"></ol>
+            </div>
+        </div>
+
+        <div id="pauseScreen" class="screen">
+            <h2>PAUSED</h2>
+            <p>SpaceキーまたはRESUMEで再開</p>
+            <button id="resumeButton">RESUME</button>
+        </div>
+
+        <div id="gameOverScreen" class="screen">
+            <h2>GAME OVER</h2>
+            <p id="resultName"></p>
+            <p id="finalScore">Score: 0</p>
+            <div class="leaderboard">
+                <h3>🏆 TOP 5 SCORE</h3>
+                <ol id="endLeaderboard"></ol>
+            </div>
+            <button id="restartButton">もう一度遊ぶ</button>
+            <button id="homeButton">HOME</button>
+        </div>
+
+        <button id="pauseButton" type="button">PAUSE</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
